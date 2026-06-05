@@ -1,0 +1,30 @@
+公司,年份,標題,主題分類,連結
+Netflix,2009,Recommender Systems [Netflix],Matrix Factorization / Rating Prediction,https://ieeexplore.ieee.org/document/5197422
+Netflix,2012,Netflix Recommendations: Beyond the 5 Stars (Part 1 & 2),Homepage Personalization / Multi-algorithm Ensemble,https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-1-55838468f429
+Netflix,2015,Algorithms Value and Measurement at Netflix,Business Value / Contextual Bandit / Retention,https://dl.acm.org/doi/pdf/10.1145/2843948
+Netflix,2017,Artwork Personalization at Netflix,Presentation Layer / Contextual Bandit,https://netflixtechblog.com/artwork-personalization-c589f074ad76
+Netflix,2018,Calibrated Recommendations,Diversity / Reranking / Anti-filter-bubble,https://dl.acm.org/doi/pdf/10.1145/3240323.3240372
+Hulu (Disney+),2011,Hulu's Recommendation System,CF / System Architecture / Diversity Reranking,https://www.cnblogs.com/zhenjing/articles/hulu-recommendation-system.html
+Hulu (Disney+),2016,CF-NADE: Collaborative Filtering with Neural Autoregressive Distribution Estimation,Neural CF / Implicit Feedback,https://arxiv.org/abs/1605.09477
+Hulu (Disney+),2018,From Relevance to Reasoning,Knowledge Graph Reasoning / Autoplay,https://dl.acm.org/doi/10.1145/3240323.3241730
+Hulu (Disney+),2018,CBVRP 2018: Content-based Video Relevance Prediction,Content-based Cold-start / i2i,https://arxiv.org/abs/1806.00737
+Hulu (Disney+),2019,CBVRP 2019: Cold-start CTR Prediction,Cold-start / CTR / User-conditioned,https://dl.acm.org/doi/10.1145/3343031.3356053
+Hulu (Disney+),2020,SMFN: Sequential Multi-Fusion Network,Multi-channel CTR Ranking,https://link.springer.com/chapter/10.1007/978-3-030-59419-0_1
+Pinterest,2015,Human Curation and Convnets: Improving Related Pins,Related Pins / i2i / Human Curation Signal,https://arxiv.org/abs/1511.04003
+Pinterest,2017,Related Pins at Pinterest: The Evolution of a Real-World Recommender System,Related Pins Evolution / Deep Learning,https://arxiv.org/abs/1702.07969
+Pinterest,2017,Pixie: A System for Recommending 3+ Billion Items in Real-Time,Real-time Graph Random Walk / Serving,https://arxiv.org/abs/1711.07601
+Pinterest,2018,PinSage: A New GCN for Web-scale Recommender Systems,GCN Embedding / Graph Neural Network,https://arxiv.org/abs/1806.01973
+Pinterest,2020,PinnerSage: Multi-Modal User Embedding Framework,Multi-interest User Embedding,https://arxiv.org/abs/2007.03634
+Pinterest,2022,PinnerFormer: Sequence Modeling for User Representation at Scale,Transformer / Sequential User Modeling,https://arxiv.org/abs/2205.04507
+Tubi,2020,I am the first ML Engineer now what?,Popularity Ranking / System Bootstrap,https://code.tubitv.com/i-am-the-first-machine-learning-engineer-now-what-b9ca1d1540a4
+Tubi,2020,ML at Tubi + Exploration & Diversity in Recommender Systems,CF / Bandit / Diversity Reranking / DPP,https://medium.com/pytorch/machine-learning-at-tubi-powering-free-movies-tv-and-news-for-all-51499643018e
+Tubi,2021,Project Spock: Content Understanding with Deep Learning,Content Embedding / Multi-modal / NLP,https://medium.com/pytorch/project-spock-at-tubi-understanding-content-using-deep-learning-for-nlp-2b102ca25ed9
+Tubi,2023,Powering Personalized Binge-Watching: Multi-Interest Real-time Retrieval,Multi-interest Retrieval / Two-tower,https://code.tubitv.com/powering-personalized-binge-watching-a-journey-of-real-time-multi-interest-based-retrieval-8aa39ed127a
+Tubi,2023,Beyond Labels: Deep Learning and LLMs for Content Metadata,Content Metadata / Genre Spectrum / LLM,https://arxiv.org/abs/2309.08787
+Tubi,2024,How to Monitor a Recommender System,Monitoring / Pipeline Reliability,https://code.tubitv.com/how-to-monitor-a-recommender-system-6d720c922c90
+愛奇藝,2017,愛奇藝個性化推薦排序實踐,Ranking / LR→GBDT→DNN 演進,https://zhuanlan.zhihu.com/p/90743839
+愛奇藝,2019,在線學習在愛奇藝信息流推薦業務中的探索與實踐,Online Learning / Real-time Training / FTRL,https://blog.csdn.net/weixin_38753262/article/details/102849460
+愛奇藝,2020,雙DNN排序模型：在線知識蒸餾在愛奇藝推薦的實踐,Knowledge Distillation / Double DNN,https://cloud.tencent.com/developer/article/1590447
+愛奇藝,2021,如何提升鏈路目標一致性？愛奇藝短視頻推薦之粗排模型優化歷程,Coarse Ranking / Distillation / Pipeline Consistency,https://blog.csdn.net/weixin_38753262/article/details/114362164
+愛奇藝,2021,千人萬面奇妙自見：愛奇藝短視頻推薦技術中多興趣召回技術的演變,Multi-interest Retrieval,https://blog.csdn.net/weixin_38753262/article/details/116246579
+愛奇藝,2021,一矢多穿：多目標排序在愛奇藝短視頻推薦中的應用,Multi-task Ranking / MMoE,https://blog.csdn.net/weixin_38753262/article/details/118227978

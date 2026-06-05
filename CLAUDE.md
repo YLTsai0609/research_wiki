@@ -6,7 +6,8 @@ Read this file before making any changes.
 ---
 
 ## What You Are Allowed To Do
-
+- If you need `python` and execute something, please use the following
+  - `conda activate research_wiki`
 - Read any file in `raw/`, `wiki/`, `templates/`, `_index.md`
 - Create or update `.md` files in `wiki/papers/`, `wiki/concepts/`, `wiki/topics/`
 - Update `_index.md`
